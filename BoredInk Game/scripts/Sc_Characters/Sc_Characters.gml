@@ -36,7 +36,7 @@ function char(_character){
 			returnmatrix = [name,dialoge, item_want,Price,haggle_number,sprite]
 			return returnmatrix
 		}
-		default: return returnmatrix = []
+		default:returnmatrix = [] return returnmatrix
 	}
 	
 }
