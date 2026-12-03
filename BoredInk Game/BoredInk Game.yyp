@@ -22,9 +22,12 @@
   },
   "name":"BoredInk Game",
   "resources":[
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
     {"id":{"name":"Object1","path":"objects/Object1/Object1.yy",},},
+    {"id":{"name":"Object2","path":"objects/Object2/Object2.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Sc_Characters","path":"scripts/Sc_Characters/Sc_Characters.yy",},},
+    {"id":{"name":"Sc_main","path":"scripts/Sc_main/Sc_main.yy",},},
     {"id":{"name":"Sp_background_test","path":"sprites/Sp_background_test/Sp_background_test.yy",},},
     {"id":{"name":"Sp_test_sprite_2","path":"sprites/Sp_test_sprite_2/Sp_test_sprite_2.yy",},},
     {"id":{"name":"Sp_test_sprite","path":"sprites/Sp_test_sprite/Sp_test_sprite.yy",},},
