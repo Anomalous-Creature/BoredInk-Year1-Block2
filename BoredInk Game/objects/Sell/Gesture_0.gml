@@ -1,0 +1,1 @@
+global.which_text = 4
