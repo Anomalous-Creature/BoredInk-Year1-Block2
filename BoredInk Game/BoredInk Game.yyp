@@ -25,8 +25,8 @@
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
     {"id":{"name":"Barter","path":"objects/Barter/Barter.yy",},},
-    {"id":{"name":"Object1","path":"objects/Object1/Object1.yy",},},
-    {"id":{"name":"Object2","path":"objects/Object2/Object2.yy",},},
+    {"id":{"name":"Character","path":"objects/Character/Character.yy",},},
+    {"id":{"name":"Main","path":"objects/Main/Main.yy",},},
     {"id":{"name":"Sell","path":"objects/Sell/Sell.yy",},},
     {"id":{"name":"Skip","path":"objects/Skip/Skip.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
