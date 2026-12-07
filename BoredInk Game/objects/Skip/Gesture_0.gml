@@ -1,3 +1,7 @@
-global.which_text = 5
-timer(2000)
-global.which_text = 4
+if global.which_text != 5{
+	global.which_text = 5
+}
+else {
+	global.which_text=0
+	global._character = "Jane"
+	}
