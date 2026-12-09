@@ -1,1 +1,1 @@
-global.which_text = 4
+next_character(false)

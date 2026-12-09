@@ -19,7 +19,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"BoredInk Game",
   "resources":[
@@ -30,6 +30,7 @@
     {"id":{"name":"Font4","path":"fonts/Font4/Font4.yy",},},
     {"id":{"name":"Barter","path":"objects/Barter/Barter.yy",},},
     {"id":{"name":"Character","path":"objects/Character/Character.yy",},},
+    {"id":{"name":"Cup","path":"objects/Cup/Cup.yy",},},
     {"id":{"name":"Main","path":"objects/Main/Main.yy",},},
     {"id":{"name":"Obj_button","path":"objects/Obj_button/Obj_button.yy",},},
     {"id":{"name":"Obj_button2","path":"objects/Obj_button2/Obj_button2.yy",},},
