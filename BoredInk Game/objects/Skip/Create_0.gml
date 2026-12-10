@@ -1,0 +1,2 @@
+	skipped = false
+	sold = false

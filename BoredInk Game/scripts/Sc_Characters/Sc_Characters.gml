@@ -49,17 +49,34 @@ function char(){
 			global.returnmatrix = [global.name,global.dialoge, global.item_want,global.Price,global.haggle_number,global.sprite]
 			break
 		}
+		case "Luke":{ 
+			global.haggle_number = 1
+			global.sprite = Sp_test_sprite
+			global.name = "Luke"
+			
+			global.intro_dialoge = "Could i have a nice dress from you?"
+			global.haggle_dialoge = "I do have some money to spare"
+			global.item_want = "Dress"
+			global.given_uninterested_item = "I really need something for my wedding"
+			global.given_interested_item = "This looks amazing i would like it"
+			global.sell_dialoge = "pleasure doing buisness"
+			global.nosell_dialoge = "Hope you have a nice day"
+			global.dialoge = [global.intro_dialoge,global.haggle_dialoge,global.given_uninterested_item,global.given_interested_item,global.sell_dialoge,global.nosell_dialoge]
+			
+			global.returnmatrix =[global.name,global.dialoge, global.item_want,global.Price,global.haggle_number,global.sprite] = [] 
+			break
+		}
 		default:
 
-			global.haggle_number = 0
-			global.sprite = Sp_test_sprite_2
+			global.haggle_number = 1
+			global.sprite = Sp_test_sprite
 			global.name = ""
 			
 			global.intro_dialoge = ""
 			global.haggle_dialoge = ""
 			global.item_want = ""
 			global.given_uninterested_item = ""
-			global.given_interested_item = "Th"
+			global.given_interested_item = ""
 			global.sell_dialoge = ""
 			global.nosell_dialoge = ""
 			global.dialoge = [global.intro_dialoge,global.haggle_dialoge,global.given_uninterested_item,global.given_interested_item,global.sell_dialoge,global.nosell_dialoge]
@@ -84,6 +101,10 @@ function char(){
 			global.Price = 1000
 			}else{global.Price = 200}
 		}
+		case "Dress": {
+			if global.item_want == global.item_selected{
+			global.Price = 1000
+			}else{global.Price = 200}
+		}
 	}
-	
 }
