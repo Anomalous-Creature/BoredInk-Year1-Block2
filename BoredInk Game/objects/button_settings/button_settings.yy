@@ -1,0 +1,43 @@
+{
+  "$GMObject":"",
+  "%Name":"button_settings",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
+  "managed":true,
+  "name":"button_settings",
+  "overriddenProperties":[],
+  "parent":{
+    "name":"BoredInk Game",
+    "path":"BoredInk Game.yyp",
+  },
+  "parentObjectId":{
+    "name":"Play_parent",
+    "path":"objects/Play_parent/Play_parent.yy",
+  },
+  "persistent":false,
+  "physicsAngularDamping":0.1,
+  "physicsDensity":0.5,
+  "physicsFriction":0.2,
+  "physicsGroup":1,
+  "physicsKinematic":false,
+  "physicsLinearDamping":0.1,
+  "physicsObject":false,
+  "physicsRestitution":0.1,
+  "physicsSensor":false,
+  "physicsShape":1,
+  "physicsShapePoints":[],
+  "physicsStartAwake":true,
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"button_text","filters":[],"listItems":[],"multiselect":false,"name":"button_text","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"settings","varType":0,},
+  ],
+  "resourceType":"GMObject",
+  "resourceVersion":"2.0",
+  "solid":false,
+  "spriteId":{
+    "name":"Sp_test_sprite1",
+    "path":"sprites/Sp_test_sprite1/Sp_test_sprite1.yy",
+  },
+  "spriteMaskId":null,
+  "visible":true,
+}
