@@ -66,7 +66,7 @@ function char(){
 			global.returnmatrix =[global.name,global.dialoge, global.item_want,global.Price,global.haggle_number,global.sprite] = [] 
 			break
 		}
-		default:
+		default:{
 
 			global.haggle_number = 1
 			global.sprite = Sp_test_sprite
@@ -83,6 +83,7 @@ function char(){
 			
 			global.returnmatrix =[global.name,global.dialoge, global.item_want,global.Price,global.haggle_number,global.sprite] = [] 
 			break
+		}
 	}
 	//THIS IS ITEMS
 	switch(global.item_selected){
@@ -90,21 +91,27 @@ function char(){
 			if global.item_want == global.item_selected{
 			global.Price = 100
 			}else{global.Price = 50}
+			break
 		}
 		case "Cup": {
 			if global.item_want == global.item_selected{
 			global.Price = 50
 			}else{global.Price = 40}
+			break
 		}
 		case "Treasure": {
 			if global.item_want == global.item_selected{
 			global.Price = 1000
 			}else{global.Price = 200}
+			break
 		}
 		case "Dress": {
 			if global.item_want == global.item_selected{
 			global.Price = 1000
 			}else{global.Price = 200}
+			break
 		}
+		default: {global.Price = 10
+		break}
 	}
 }
