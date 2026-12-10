@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite8",
-    "path":"sprites/Sprite8/Sprite8.yy",
+    "name":"coino_deska",
+    "path":"sprites/coino_deska/coino_deska.yy",
   },
   "spriteMaskId":null,
   "visible":true,
