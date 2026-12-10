@@ -8,8 +8,8 @@
   "name":"button_credits",
   "overriddenProperties":[],
   "parent":{
-    "name":"BoredInk Game",
-    "path":"BoredInk Game.yyp",
+    "name":"buttons",
+    "path":"folders/buttons.yy",
   },
   "parentObjectId":{
     "name":"Play_parent",

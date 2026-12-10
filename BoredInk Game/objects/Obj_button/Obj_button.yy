@@ -6,8 +6,8 @@
   "name":"Obj_button",
   "overriddenProperties":[],
   "parent":{
-    "name":"BoredInk Game",
-    "path":"BoredInk Game.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

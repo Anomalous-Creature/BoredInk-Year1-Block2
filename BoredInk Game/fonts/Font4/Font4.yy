@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"Font4",
   "parent":{
-    "name":"BoredInk Game",
-    "path":"BoredInk Game.yyp",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[
