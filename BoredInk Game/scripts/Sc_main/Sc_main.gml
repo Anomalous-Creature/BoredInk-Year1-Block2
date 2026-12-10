@@ -2,16 +2,13 @@ function Sc_main(){
 	draw_text(x,y,"test")
 }
 Time = 0
-function next_character(Skip){
-	if (global.which_text != 5 && Skip == true){
-		global.which_text = 5
-	}
-	else if (global.which_text = 5 || global.which_text = 4){
+function next_character(skipped = false,sold = false){
+	
+	rand_char = irandom(array_length(global.character_array_rand)-1)
+	if (skipped == true || sold == true){
 		global.which_text = 0
-		global._character = "Jane"
+		global._character = global.character_array_rand[rand_char]
+		array_delete(global.character_array_rand, rand_char, 1)
 	}
-	else if ((global.which_text == 3 || global.which_text == 2) && Skip = false){
-		global.money += global.Price
-		global.which_text = 4
-	}
+
 }
