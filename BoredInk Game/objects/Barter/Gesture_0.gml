@@ -1,1 +1,1 @@
-global.which_text = 1
+if (!(global.item_selected = "")){global.which_text = 1}

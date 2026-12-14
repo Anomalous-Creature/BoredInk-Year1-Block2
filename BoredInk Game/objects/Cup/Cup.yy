@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite9",
-    "path":"sprites/Sprite9/Sprite9.yy",
+    "name":"Sp_Cup",
+    "path":"sprites/Sp_Cup/Sp_Cup.yy",
   },
   "spriteMaskId":null,
   "visible":true,

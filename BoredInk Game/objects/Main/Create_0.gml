@@ -1,5 +1,5 @@
-Temp_Char = "John"
-global.character_array_rand = ["Jane", "Luke" ]
+Temp_Char = "Charles Mercer"
+
 global.which_text = 0
 global._character = Temp_Char
 global.item_selected = ""
