@@ -23,7 +23,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"BoredInk Game",
   "resources":[
@@ -74,6 +74,8 @@
     {"id":{"name":"Sp_Vase","path":"sprites/Sp_Vase/Sp_Vase.yy",},},
     {"id":{"name":"Sprite_background_shop_morals","path":"sprites/Sprite_background_shop_morals/Sprite_background_shop_morals.yy",},},
     {"id":{"name":"Sprite2","path":"sprites/Sprite2/Sprite2.yy",},},
+    {"id":{"name":"Sprite23","path":"sprites/Sprite23/Sprite23.yy",},},
+    {"id":{"name":"Sprite24","path":"sprites/Sprite24/Sprite24.yy",},},
     {"id":{"name":"Sprite9","path":"sprites/Sprite9/Sprite9.yy",},},
   ],
   "resourceType":"GMProject",
