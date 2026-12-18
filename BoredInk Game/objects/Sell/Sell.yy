@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sp_Test_button",
-    "path":"sprites/Sp_Test_button/Sp_Test_button.yy",
+    "name":"Sell_button_sprite",
+    "path":"sprites/Sell_button_sprite/Sell_button_sprite.yy",
   },
   "spriteMaskId":null,
   "visible":true,

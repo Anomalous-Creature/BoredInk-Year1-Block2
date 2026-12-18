@@ -2,6 +2,17 @@
   "$GMRoomUI":"",
   "%Name":"RoomUI",
   "children":[
+    {"$GMRUILayer":"v1","%Name":"UILayer_2","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_9","alignItems":2,"children":[
+            {"$GMRTextItem":"v3","%Name":"text_17706452","alignment":0,"charSpacing":0.0,"colour":4278190258,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"Font8","path":"fonts/Font8/Font8.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_17706452","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":3.7406013,"scaleY":2.8099415,"text":"Sell","wrap":false,"x":-0.92858887,"y":0.0,},
+          ],"flexDirection":0,"height":{"unit":3,"value":18.0,},"justifyContent":1,"name":"FlexPanel_9","nodeColour":4282943218,"positionBottom":{"unit":1,"value":308.0,},"positionLeft":{"unit":1,"value":553.0,},"positionType":2,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":92.0,},},
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_8","alignItems":2,"children":[
+            {"$GMRTextItem":"v3","%Name":"text_5A40AA2F","alignment":0,"charSpacing":0.0,"colour":4278190258,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"Font7","path":"fonts/Font7/Font7.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_5A40AA2F","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":2.904096,"scaleY":2.761905,"text":"Barter","wrap":false,"x":0.7402649,"y":0.0,},
+          ],"flexDirection":0,"gapColumn":2.0,"height":{"unit":3,"value":21.0,},"justifyContent":1,"name":"FlexPanel_8","nodeColour":4294068457,"positionBottom":{"unit":1,"value":308.0,},"positionLeft":{"unit":1,"value":276.0,},"positionType":2,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":77.0,},},
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_10","alignItems":2,"children":[
+            {"$GMRTextItem":"v3","%Name":"text_5E2072CB","alignment":0,"charSpacing":0.0,"colour":4278190258,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"Font9","path":"fonts/Font9/Font9.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_5E2072CB","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":3.4874463,"scaleY":2.631579,"text":"Skip","wrap":false,"x":-110.04968,"y":840.3889,},
+          ],"flexDirection":0,"height":{"unit":3,"value":19.0,},"justifyContent":1,"name":"FlexPanel_10","nodeColour":4294068309,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":71.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":0,"name":"UILayer_2","nodeColour":4282970825,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
     {"$GMRUILayer":"v1","%Name":"UILayer_1","alignItems":2,"children":[
         {"$GMRFlexPanel":"","%Name":"FlexPanel_7","alignItems":2,"children":[],"flexDirection":0,"height":{"unit":1,"value":0.0,},"justifyContent":1,"name":"FlexPanel_7","nodeColour":4282970842,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":300.0,},},
         {"$GMRFlexPanel":"","%Name":"FlexPanel","alignItems":2,"children":[
@@ -14,7 +25,7 @@
         {"$GMRFlexPanel":"","%Name":"FlexPanel_1","alignItems":2,"children":[
             {"$GMRFlexPanel":"","%Name":"FlexPanel_5","alignItems":2,"children":[],"flexDirection":0,"height":{"unit":3,"value":19.0,},"justifyContent":1,"name":"FlexPanel_5","nodeColour":4289349874,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":64.0,},},
           ],"flexDirection":0,"height":{"unit":1,"value":100.0,},"justifyContent":1,"name":"FlexPanel_1","nodeColour":4294068384,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":200.0,},},
-      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UILayer_1","nodeColour":4294107208,"paddingBottom":{"unit":1,"value":89.0,},"paddingLeft":{"unit":1,"value":152.0,},"paddingRight":{"unit":1,"value":191.0,},"paddingTop":{"unit":1,"value":119.0,},"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UILayer_1","nodeColour":4294107208,"paddingBottom":{"unit":1,"value":89.0,},"paddingLeft":{"unit":1,"value":152.0,},"paddingRight":{"unit":1,"value":191.0,},"paddingTop":{"unit":1,"value":119.0,},"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
   ],
   "locked":false,
   "name":"RoomUI",
