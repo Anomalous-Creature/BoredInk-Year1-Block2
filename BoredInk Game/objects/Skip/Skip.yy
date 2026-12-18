@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sell_button_sprite",
-    "path":"sprites/Sell_button_sprite/Sell_button_sprite.yy",
+    "name":"button_sprite",
+    "path":"sprites/button_sprite/button_sprite.yy",
   },
   "spriteMaskId":null,
   "visible":true,
