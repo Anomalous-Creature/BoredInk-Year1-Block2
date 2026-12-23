@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sp_test_sprite1",
-    "path":"sprites/Sp_test_sprite1/Sp_test_sprite1.yy",
+    "name":"woodpl",
+    "path":"sprites/woodpl/woodpl.yy",
   },
   "spriteMaskId":null,
   "visible":true,
